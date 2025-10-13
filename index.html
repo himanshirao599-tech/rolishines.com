@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rolishines — Your Sparkle, Our Shine</title>
+  <meta name="description" content="Rolishines — Elegant handcrafted jewellery. Your sparkle, our shine." />
+
+  <style>
+    :root{
+      --bg:#fffaf7; --card:#ffffff; --accent:#b8860b;
+      --muted:#6b6b6b; --radius:14px; --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:linear-gradient(180deg,#fffaf7 0%,#fff 100%); color:#111}
+    .wrap{max-width:var(--maxw); margin:32px auto; padding:24px}
+
+    header{display:flex;align-items:center;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#fff 0%,#fffaf0 60%);box-shadow:0 6px 18px rgba(184,134,11,0.12);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px;border:1px solid rgba(0,0,0,0.03)}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:0;color:var(--muted);font-size:14px}
+    nav{margin-left:auto}
+    nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a.cta{background:var(--accent);color:white;padding:8px 12px;border-radius:10px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero-card{background:var(--card);padding:28px;border-radius:18px;box-shadow:0 8px 30px rgba(16,16,16,0.06)}
+    .hero h2{margin:0 0 8px;font-size:28px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .btn{display:inline-block;padding:12px 16px;border-radius:12px;font-weight:700;text-decoration:none}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{border:2px solid var(--accent);color:var(--accent);background:transparent}
+    .features{display:flex;gap:18px;margin-top:18px}
+    .feature{flex:1;padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.6),transparent);border:1px solid rgba(0,0,0,0.03)}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .product{background:var(--card);padding:12px;border-radius:12px;text-align:center;border:1px solid rgba(0,0,0,0.04)}
+    .product img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .product h4{margin:8px 0 4px}
+    .product p{margin:0;color:var(--muted);font-size:13px}
+    section{margin-top:36px}
+    .about .card{padding:20px;border-radius:12px;background:var(--card);box-shadow:0 10px 30px rgba(16,16,16,0.03)}
+    footer{margin-top:42px;padding:20px;border-radius:12px;background:linear-gradient(180deg,#fff 0%,#fffaf6 100%);display:flex;justify-content:space-between;align-items:center}
+    .socials a{margin-left:12px;text-decoration:none;color:var(--muted);font-weight:700}
+    form{display:grid;gap:10px}
+    input,textarea{padding:12px;border-radius:10px;border:1px solid rgba(0,0,0,0.06)}
+    .whatsapp{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(184,134,11,0.18);z-index:60}
+    @media (max-width:920px){.hero{grid-template-columns:1fr}.product-grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.product-grid{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start;gap:8px}nav{margin-left:0}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">RS</div>
+        <div>
+          <h1>Rolishines</h1>
+          <p class="lead">Your sparkle, our shine</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+        <a href="#chat" class="cta">Chat</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-card">
+          <h2>Timeless Jewellery — Handcrafted With Care</h2>
+          <p>Discover delicate designs and bold statement pieces. Perfect for gifting or everyday sparkle.</p>
+          <div class="features">
+            <div class="feature"><strong>Free shipping</strong><div style="font-size:13px;color:var(--muted)">On orders above ₹1999</div></div>
+            <div class="feature"><strong>Secure checkout</strong><div style="font-size:13px;color:var(--muted)">Multiple payment options</div></div>
+            <div class="feature"><strong>Natural materials</strong><div style="font-size:13px;color:var(--muted)">Gold-plated & sterling options</div></div>
+          </div>
+          <div style="margin-top:16px">
+            <a class="btn btn-primary" href="#products">Shop Products</a>
+            <a class="btn btn-outline" href="#contact">Contact Us</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="card">
+          <h3>About Rolishines</h3>
+          <p style="color:var(--muted)">Rolishines creates thoughtfully designed jewellery that celebrates every moment. We believe small details make big impressions — our pieces are handcrafted and quality-checked for lasting shine.</p>
+        </div>
+      </section>
+
+      <section id="products">
+        <h3>Products</h3>
+        <div class="product-grid">
+          <div class="product">
+            <img src="https://via.placeholder.com/400x300?text=Ring+1" alt="Ring 1"/>
+            <h4>Elegant Ring</h4>
+            <p>Gold-plated ring with zircon accent — ₹1299</p>
+          </div>
+          <div class="product">
+            <img src="https://via.placeholder.com/400x300?text=Necklace+1" alt="Necklace 1"/>
+            <h4>Classic Necklace</h4>
+            <p>Sterling pendant on adjustable chain — ₹2199</p>
+          </div>
+          <div class="product">
+            <img src="https://via.placeholder.com/400x300?text=Earrings+1" alt="Earrings 1"/>
+            <h4>Statement Earrings</h4>
+            <p>Lightweight, gold-plated — ₹999</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h3>Contact</h3>
+        <form id="contactForm">
+          <input id="name" placeholder="Your name" required />
+          <input id="email" placeholder="Email" type="email" required />
+          <textarea id="message" placeholder="Message" rows="5" required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </section>
+
+      <section id="chat">
+        <h3>Chat with us</h3>
+        <p style="color:var(--muted)">You can message us directly or open WhatsApp chat.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>Rolishines</strong>
+        <div style="color:var(--muted);font-size:13px">Your sparkle, our shine</div>
+      </div>
+      <div class="socials">
+        <a href="https://instagram.com/yourprofile" target="_blank">Instagram</a>
+        <a href="https://facebook.com/yourpage" target="_blank">Facebook</a>
+      </div>
+    </footer>
+  </div>
+
+  <a class="whatsapp" href="https://wa.me/911234567890" target="_blank" title="Chat on WhatsApp">💬</a>
+</body>
+</html>
